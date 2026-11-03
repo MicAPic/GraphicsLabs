@@ -74,34 +74,34 @@ int main() {
 	//}
 
 	// Задание 4
-	//Shader shader("textured.vs", "textured.frag");
-	//Texture texture("container.jpg");
-	//Mesh rectangle(
-	//	{
-	//		 0.5f,  0.5f, 0.0f,   1.0f, 0.0f, 0.0f,   1.0f, 1.0f,
-	//		 0.5f, -0.5f, 0.0f,   0.0f, 1.0f, 0.0f,   1.0f, 0.0f,
-	//		-0.5f, -0.5f, 0.0f,   0.0f, 0.0f, 1.0f,   0.0f, 0.0f,
-	//		-0.5f,  0.5f, 0.0f,   1.0f, 1.0f, 0.0f,   0.0f, 1.0f
-	//	},
-	//	{ 3, 3, 2 },
-	//	{
-	//		0, 1, 3,
-	//		1, 2, 3
-	//	}
-	//);
+	Shader shader("textured.vs", "textured.frag");
+	Texture texture("container.jpg");
+	Mesh rectangle(
+		{
+			 0.5f,  0.5f, 0.0f,   1.0f, 0.0f, 0.0f,   1.0f, 1.0f,
+			 0.5f, -0.5f, 0.0f,   0.0f, 1.0f, 0.0f,   1.0f, 0.0f,
+			-0.5f, -0.5f, 0.0f,   0.0f, 0.0f, 1.0f,   0.0f, 0.0f,
+			-0.5f,  0.5f, 0.0f,   1.0f, 1.0f, 0.0f,   0.0f, 1.0f
+		},
+		{ 3, 3, 2 },
+		{
+			0, 1, 3,
+			1, 2, 3
+		}
+	);
 
-	//while (!window.ShouldClose()) {
-	//	window.PollEvents();
+	while (!window.ShouldClose()) {
+		window.PollEvents();
 
-	//	glClearColor(0.2f, 0.3f, 0.3f, 1.0f);
-	//	glClear(GL_COLOR_BUFFER_BIT);
+		glClearColor(0.2f, 0.3f, 0.3f, 1.0f);
+		glClear(GL_COLOR_BUFFER_BIT);
 
-	//	shader.Use();
-	//	texture.Bind();
-	//	rectangle.Draw();
+		shader.Use();
+		texture.Bind();
+		rectangle.Draw();
 
-	//	window.SwapBuffers();
-	//}
+		window.SwapBuffers();
+	}
 
 	return 0;
 }
