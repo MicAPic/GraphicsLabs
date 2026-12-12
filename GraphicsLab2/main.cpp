@@ -134,7 +134,6 @@ int main() {
 	//	glm::mat4 model = glm::mat4(1.0f);
 	//	model = glm::rotate(model, glm::radians(-55.0f), glm::vec3(1.0f, 0.0f, 0.0f));
 	//	glm::mat4 view = glm::mat4(1.0f);
-	//	// Обратите внимание, что мы смещаем сцену в направлении обратном тому, в котором мы хотим переместиться
 	//	view = glm::translate(view, glm::vec3(0.0f, 0.0f, -3.0f));
 	//	glm::mat4 projection = glm::perspective(glm::radians(45.0f), (GLfloat)Const::WINDOW_WIDTH / (GLfloat)Const::WINDOW_HEIGHT, 0.1f, 100.0f);
 	//	SetTransformations(shader, model, view, projection);
